@@ -13,5 +13,5 @@ test('test', async ({ page }) => {
   await page.getByTestId('input').nth(5).fill('5');
   await page.getByRole('button', { name: 'Verify OTP' }).click();
   await page.getByRole('button', { name: 'Account settings' }).click();
-  await page.getByRole('menuitem', { name: 'Login' }).click();
+  await page.getByRole('menuitem', { name: 'Logout' }).click();
 });
